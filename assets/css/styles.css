@@ -421,7 +421,6 @@ a:focus-visible {
 .page-en-pratique .practice-gallery-item img[src*="groupe.png"],
 .page-en-pratique .practice-gallery-item img[src*="groupe1.png"],
 .page-en-pratique .practice-gallery-item img[src*="pratique.jpeg"],
-.page-en-pratique .practice-gallery-item img[src*="pratique1.png"],
 .page-en-pratique .practice-gallery-item img[src*="pratique2.png"] {
   height: clamp(480px, 48vh, 620px); /* same visual height */
   max-width: 900px; /* same max width */
@@ -440,7 +439,6 @@ a:focus-visible {
 }
 
 /* Photo images: cover but sized by same height so they visually match posters */
-.page-en-pratique .practice-gallery-item img[src*="pratique1.png"],
 .page-en-pratique .practice-gallery-item img[src*="pratique2.png"] {
   object-fit: cover;
 }
@@ -450,7 +448,6 @@ a:focus-visible {
   .page-en-pratique .practice-gallery-item img[src*="groupe.png"],
   .page-en-pratique .practice-gallery-item img[src*="groupe1.png"],
   .page-en-pratique .practice-gallery-item img[src*="pratique.jpeg"],
-  .page-en-pratique .practice-gallery-item img[src*="pratique1.png"],
   .page-en-pratique .practice-gallery-item img[src*="pratique2.png"] {
     height: auto;
     width: 100%;
@@ -987,15 +984,14 @@ h3 {
   height: clamp(420px, 48vh, 620px); /* match photos' visual height */
 }
 
-/* Force the two cabinet photos to fill the same visual frame as others */
-.page-en-pratique .practice-gallery-item.practice-poster img[src*="pratique1.png"],
+/* Force the cabinet photo to fill the same visual frame as others */
 .page-en-pratique .practice-gallery-item.practice-poster img[src*="pratique2.png"] {
   object-fit: cover;
   height: clamp(420px, 48vh, 620px);
 }
 
 /* Strong override: make all gallery items use the same visual frame
-   - ensures pratique1/pratique2 fill same height as other images
+   - ensures pratique2 fills the same height as other images
    - reduces extra white by keeping padding small on the figure
 */
 .page-en-pratique .practice-gallery {
@@ -1039,8 +1035,7 @@ h3 {
   object-position: center;
 }
 
-/* Ensure pratique photos match the same visual frame */
-.page-en-pratique .practice-gallery-item img[src*="pratique1.png"],
+/* Ensure the pratique photo matches the same visual frame */
 .page-en-pratique .practice-gallery-item img[src*="pratique2.png"] {
   height: clamp(480px, 48vh, 620px);
   width: 100%;
